@@ -1,1 +1,147 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 8%;
+    border-bottom: 1px solid #263247;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+nav ul a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+nav ul a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 75vh;
+    padding: 110px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.intro {
+    color: #38bdf8;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.hero-text {
+    max-width: 600px;
+    color: #94a3b8;
+    margin-bottom: 32px;
+    font-size: 18px;
+}
+
+.button {
+    background: #38bdf8;
+    color: #0b1120;
+    padding: 13px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section:not(.hero) {
+    padding: 70px 8%;
+    border-top: 1px solid #263247;
+}
+
+section h2 {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+section p {
+    max-width: 750px;
+    color: #cbd5e1;
+}
+
+#projects, #contact {
+    min-height: 220px;
+}
+
+#contact a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #38bdf8;
+}
+
+footer {
+    padding: 25px 8%;
+    text-align: center;
+    color: #64748b;
+    border-top: 1px solid #263247;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 80px 6%;
+    }
+
+    section:not(.hero) {
+        padding: 55px 6%;
+    }
+}
