@@ -1414,35 +1414,4 @@ a {
   .floating-card {
     min-width: 155px;
   }
-  /* Illustrated professional hero portrait */
-
-.hero-portrait {
-  width: 100%;
-  min-height: 460px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-.hero-portrait img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 540px;
-  object-fit: contain;
-  filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.2));
-}
-
-@media (max-width: 700px) {
-  .hero-portrait {
-    min-height: auto;
-    margin-top: 25px;
-  }
-
-  .hero-portrait img {
-    width: 110%;
-    max-height: none;
-  }
-}
 }
