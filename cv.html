@@ -2,507 +2,728 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#071426">
-  <meta name="description" content="Professional CV of Amina Yakub Mwinyijuma, emerging software development, software analysis and intelligent systems professional.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Curriculum Vitae of Amina Yakub Mwinyijuma">
+<title>CV | Amina Yakub Mwinyijuma</title>
 
-  <title>Amina Yakub Mwinyijuma | Professional CV</title>
+<style>
+:root {
+    --navy: #10243a;
+    --blue: #1769aa;
+    --ink: #263445;
+    --muted: #617184;
+    --line: #dce4ec;
+    --pale: #f2f6fa;
+}
 
-  <style>
-    :root {
-      --navy: #071426;
-      --navy-light: #10243b;
-      --blue: #2878bd;
-      --blue-light: #eaf3fb;
-      --white: #ffffff;
-      --text: #263548;
-      --muted: #64748b;
-      --line: #dce5ee;
-      --background: #f2f5f9;
-    }
+* {
+    box-sizing: border-box;
+}
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+body {
+    margin: 0;
+    background: #eaf0f6;
+    color: var(--ink);
+    font: 15px/1.62 "Segoe UI", Arial, sans-serif;
+}
+
+/* TOP NAVIGATION */
+.toolbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px;
+    background: rgba(16,36,58,.97);
+}
+
+.toolbar a,
+.toolbar button {
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,.4);
+    border-radius: 6px;
+    padding: 9px 16px;
+    color: #fff;
+    background: transparent;
+    text-decoration: none;
+    font: 600 13px "Segoe UI", Arial, sans-serif;
+    cursor: pointer;
+}
+
+.toolbar button {
+    color: var(--navy);
+    background: #fff;
+    border-color: #fff;
+}
+
+.toolbar a:hover,
+.toolbar button:hover {
+    opacity: .85;
+}
+
+/* CV PAGE */
+.cv {
+    max-width: 900px;
+    margin: 34px auto;
+    padding: 54px 66px;
+    background: #fff;
+    box-shadow: 0 12px 40px rgba(16,36,58,.12);
+}
+
+.cv-header {
+    text-align: center;
+    padding: 5px 0 25px;
+    border-bottom: 3px solid var(--navy);
+    margin-bottom: 28px;
+}
+
+.cv-header .eyebrow {
+    margin: 0 0 8px;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 2.2px;
+}
+
+.cv-header h1 {
+    margin: 0;
+    color: var(--navy);
+    font-size: 31px;
+    letter-spacing: 1.1px;
+    line-height: 1.2;
+}
+
+.cv-header .tagline {
+    margin: 12px 0 0;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: .7px;
+}
+
+section {
+    margin: 0 0 25px;
+}
+
+.cv h2 {
+    margin: 27px 0 13px;
+    padding-bottom: 7px;
+    border-bottom: 1.5px solid var(--blue);
+    color: var(--navy);
+    font-size: 16px;
+    letter-spacing: .55px;
+    text-transform: uppercase;
+    break-after: avoid;
+}
+
+.cv h3 {
+    margin: 18px 0 8px;
+    color: var(--blue);
+    font-size: 15px;
+    break-after: avoid;
+}
+
+.cv p {
+    margin: 0 0 11px;
+    text-align: justify;
+}
+
+.cv ul {
+    margin: 7px 0 14px;
+    padding-left: 22px;
+}
+
+.cv li {
+    margin-bottom: 5px;
+}
+
+.cv table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 14px;
+    font-size: 13.5px;
+}
+
+.cv th,
+.cv td {
+    border: 1px solid var(--line);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.cv th {
+    background: var(--pale);
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.cv strong {
+    color: #20354b;
+}
+
+.cv a {
+    color: var(--blue);
+    overflow-wrap: anywhere;
+}
+
+.cv hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 22px 0;
+}
+
+.meta {
+    margin: 4px 0;
+}
+
+.referee {
+    padding: 10px 14px;
+    margin: 10px 0;
+    border-left: 3px solid var(--blue);
+    background: #f7f9fc;
+}
+
+.referee h3 {
+    margin: 0 0 5px;
+}
+
+.referee p {
+    margin: 2px 0;
+    text-align: left;
+}
+
+.note {
+    color: var(--muted);
+    font-size: 13px;
+    font-style: italic;
+}
+
+.declaration {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 2px solid var(--navy);
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 700px) {
+    .cv {
+        margin: 0;
+        padding: 28px 20px;
+        box-shadow: none;
     }
 
     body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      background: var(--background);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 35px 15px;
+        background: #fff;
     }
 
-    .actions {
-      max-width: 900px;
-      margin: 0 auto 18px;
-      display: flex;
-      justify-content: flex-end;
-      gap: 12px;
-    }
-
-    .actions a,
-    .actions button {
-      display: inline-block;
-      border: none;
-      border-radius: 5px;
-      padding: 11px 19px;
-      font-size: 13px;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-    }
-
-    .back-link {
-      color: var(--navy);
-      background: white;
-      border: 1px solid var(--line) !important;
-    }
-
-    .download-button {
-      color: white;
-      background: var(--blue);
-    }
-
-    .cv-container {
-      max-width: 900px;
-      margin: auto;
-      background: var(--white);
-      box-shadow: 0 15px 45px rgba(7, 20, 38, 0.09);
-    }
-
-    .cv-header {
-      background: var(--navy);
-      color: white;
-      padding: 48px 55px 38px;
-      border-bottom: 5px solid var(--blue);
+    .toolbar {
+        position: static;
+        flex-wrap: wrap;
     }
 
     .cv-header h1 {
-      font-size: clamp(27px, 5vw, 39px);
-      line-height: 1.2;
-      letter-spacing: 1px;
-      margin-bottom: 13px;
+        font-size: 25px;
     }
 
-    .professional-title {
-      color: #8ec8f5;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 1.2px;
-      line-height: 1.8;
-      max-width: 650px;
+    .cv table {
+        font-size: 12px;
     }
 
-    .contact-details {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 22px;
-      margin-top: 22px;
-      color: #d6e1ec;
-      font-size: 12px;
+    .cv th,
+    .cv td {
+        padding: 6px;
+    }
+}
+
+/* A4 PDF PRINT SETTINGS */
+@page {
+    size: A4;
+    margin: 15mm 14mm;
+}
+
+@media print {
+    body {
+        background: #fff;
+        color: #172536;
+        font-size: 10.5pt;
+        line-height: 1.45;
     }
 
-    .contact-details a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .cv-body {
-      padding: 36px 55px 48px;
-    }
-
-    .section {
-      margin-bottom: 27px;
-    }
-
-    .section-heading {
-      color: var(--navy);
-      font-size: 14px;
-      text-transform: uppercase;
-      letter-spacing: 1.4px;
-      margin-bottom: 13px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .section-heading span {
-      color: var(--blue);
-    }
-
-    .profile {
-      font-size: 13px;
-      line-height: 1.85;
-      color: var(--text);
-    }
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    .skill-item {
-      background: #f7f9fc;
-      padding: 12px 14px;
-      border-left: 3px solid var(--blue);
-      border-radius: 3px;
-    }
-
-    .skill-item h3 {
-      font-size: 12px;
-      color: var(--navy);
-      margin-bottom: 4px;
-    }
-
-    .skill-item p {
-      font-size: 11.5px;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    .entry {
-      margin-bottom: 17px;
-    }
-
-    .entry h3 {
-      color: var(--navy);
-      font-size: 13px;
-      margin-bottom: 3px;
-    }
-
-    .entry-meta {
-      color: var(--blue);
-      font-size: 11px;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-
-    .entry p {
-      font-size: 12px;
-      line-height: 1.75;
-    }
-
-    .entry ul {
-      padding-left: 19px;
-      font-size: 12px;
-      line-height: 1.8;
-    }
-
-    .entry li {
-      padding-left: 2px;
-      margin-bottom: 3px;
-    }
-
-    .education-card {
-      padding: 15px 18px;
-      background: var(--blue-light);
-      border-left: 3px solid var(--blue);
-    }
-
-    .education-card h3 {
-      font-size: 13px;
-      color: var(--navy);
-    }
-
-    .education-card p {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 3px;
-    }
-
-    .interests {
-      font-size: 12px;
-      line-height: 2;
-    }
-
-    .cv-footer {
-      background: #f7f9fc;
-      border-top: 1px solid var(--line);
-      padding: 15px 55px;
-      color: var(--muted);
-      font-size: 10px;
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    @media (max-width: 650px) {
-      body {
-        padding: 15px 8px;
-      }
-
-      .cv-header {
-        padding: 32px 23px;
-      }
-
-      .cv-body {
-        padding: 27px 23px 35px;
-      }
-
-      .skills-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .cv-footer {
-        padding: 15px 23px;
-      }
-
-      .actions {
-        justify-content: center;
-      }
-    }
-
-    @media print {
-      @page {
-        size: A4;
-        margin: 12mm;
-      }
-
-      body {
-        background: white;
-        padding: 0;
-      }
-
-      .actions {
+    .toolbar {
         display: none !important;
-      }
-
-      .cv-container {
-        box-shadow: none;
-        max-width: 100%;
-      }
-
-      .cv-header {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      .skill-item,
-      .education-card,
-      .cv-footer {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      .section,
-      .entry,
-      .skill-item,
-      .education-card {
-        break-inside: avoid;
-      }
     }
-  </style>
+
+    .cv {
+        width: auto;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+    }
+
+    .cv-header {
+        padding-bottom: 16px;
+        margin-bottom: 20px;
+    }
+
+    .cv-header h1 {
+        font-size: 24pt;
+    }
+
+    .cv h2 {
+        font-size: 11pt;
+        margin-top: 19px;
+    }
+
+    .cv h3 {
+        font-size: 10.5pt;
+    }
+
+    .cv table {
+        font-size: 9pt;
+        break-inside: avoid;
+    }
+
+    .cv th,
+    .cv td {
+        padding: 5px 7px;
+    }
+
+    .cv a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    .cv p,
+    .cv li {
+        orphans: 3;
+        widows: 3;
+    }
+}
+</style>
 </head>
 
 <body>
 
-  <div class="actions">
-    <a href="index.html" class="back-link">← Portfolio</a>
-    <button class="download-button" onclick="window.print()">
-      Download CV / Save as PDF
+<!-- NAVIGATION AND PDF BUTTON -->
+<nav class="toolbar" aria-label="CV actions">
+    <a href="index.html">← Back to Portfolio</a>
+
+    <button type="button" onclick="window.print()">
+        Download / Save as PDF
     </button>
-  </div>
+</nav>
 
-  <main class="cv-container">
+<main class="cv">
 
-    <header class="cv-header">
-      <h1>AMINA YAKUB MWINYIJUMA</h1>
+<!-- HEADER -->
+<header class="cv-header">
+    <p class="eyebrow">CURRICULUM VITAE</p>
 
-      <p class="professional-title">
-        EMERGING SOFTWARE DEVELOPMENT, SOFTWARE ANALYSIS
-        &amp; INTELLIGENT SYSTEMS PROFESSIONAL
-      </p>
+    <p class="tagline">
+    </p>
+</header>
 
-      <div class="contact-details">
-        <span>Arusha, Tanzania</span>
-        <a href="mailto:aminayakubmwinyijuma@gmail.com">
-          aminayakubmwinyijuma@gmail.com
-        </a>
-      </div>
-    </header>
+<!-- 1. PERSONAL PARTICULARS -->
+<section>
+<h2>1. PERSONAL PARTICULARS</h2>
 
-    <div class="cv-body">
+<table>
+<tbody>
+<tr><th>Particular</th><th>Details</th></tr>
+<tr><td>Gendar</td><td>Female</td></tr>
+<tr><td>Full Name</td><td>Amina Yakubu Mwinyijuma</td></tr>
+<tr><td>Nationality</td><td>Tanzanian</td></tr>
+<tr><td>Mobile Number</td><td>+255750356352</td></tr>
+<tr><td>Email Address</td><td><a href="mailto:aminayakubmwinyijuma@gmail.com">aminayakubmwinyijuma@gmail.com</a></td></tr>
+<tr><td>Current Residence</td><td>Arusha, Tanzania</td></tr>
+<tr><td>Professional Portfolio</td><td><a href="https://aminayakub-tech-development.github.io/">https://aminayakub-tech-development.github.io/</a></td></tr>
+</tbody>
+</table>
+</section>
 
-      <section class="section">
-        <h2 class="section-heading">Professional <span>Profile</span></h2>
+<!-- 2. PROFESSIONAL PROFILE -->
+<section>
+<h2>2. PROFESSIONAL PROFILE</h2>
 
-        <p class="profile">
-          Emerging software development and software analysis professional
-          with a foundation in programming, object-oriented software design,
-          web application development, database systems and software testing.
-          Currently pursuing a Bachelor of Computer Science at Arusha
-          Technical College, with academic project experience spanning
-          software applications, information management systems and
-          machine-learning classification. Gained practical workplace
-          exposure to ICT support, software testing and software analysis
-          through industrial training. Interested in developing reliable,
-          practical software solutions and intelligent systems that address
-          real-world challenges.
-        </p>
-      </section>
+<p>
+An emerging Software Development, Software Analysis and Intelligent Systems professional with an academic background in Computer Science and practical experience in developing software applications, analysing system requirements, working with databases and applying computational techniques to solve real-world problems.
+</p>
 
-      <section class="section">
-        <h2 class="section-heading">Technical <span>Expertise</span></h2>
+<p>
+Possesses programming knowledge in Python, Java, PHP, C and JavaScript, alongside experience with software development frameworks, relational database technologies, web development and version control tools. Has an interest in software engineering, intelligent systems, machine learning and business process automation.
+</p>
 
-        <div class="skills-grid">
+<p>
+Demonstrates the ability to approach technical challenges analytically, translate problem requirements into software solutions, collaborate on development projects and continuously acquire new technical competencies. Aspires to contribute to the design, development, analysis and improvement of reliable and efficient information systems.
+</p>
+</section>
 
-          <div class="skill-item">
-            <h3>Programming Languages</h3>
-            <p>PHP, Python, Java, C and JavaScript</p>
-          </div>
+<!-- 3. CAREER OBJECTIVE -->
+<section>
+<h2>3. CAREER OBJECTIVE</h2>
 
-          <div class="skill-item">
-            <h3>Frameworks &amp; Web Development</h3>
-            <p>Laravel, Spring Boot, HTML, CSS and REST API fundamentals</p>
-          </div>
+<p>
+To build a successful professional career in software development, software analysis and intelligent systems by applying Computer Science knowledge, technical competencies and innovative problem-solving approaches. Seeking an opportunity to contribute to the development and improvement of technology solutions while gaining practical industry experience, strengthening professional capabilities and supporting organisational digital transformation.
+</p>
+</section>
 
-          <div class="skill-item">
-            <h3>Database Technologies</h3>
-            <p>MySQL, PostgreSQL and relational database design concepts</p>
-          </div>
+<!-- 4. EDUCATION BACKGROUND -->
+<section>
+<h2>4. EDUCATION BACKGROUND</h2>
 
-          <div class="skill-item">
-            <h3>Software Engineering</h3>
-            <p>Object-oriented programming, requirements analysis, debugging,
-              software testing and technical documentation</p>
-          </div>
+<table>
+<tbody>
+<tr>
+<th>Period</th>
+<th>Institution</th>
+<th>Qualification/Award</th>
+<th>Qualification/Award</th>
+</tr>
 
-          <div class="skill-item">
-            <h3>Intelligent Systems</h3>
-            <p>Machine-learning fundamentals, classification algorithms,
-              model evaluation and prompt engineering</p>
-          </div>
+<tr>
+<td>2024–2027</td>
+<td>Arusha Technical College</td>
+<td>Bachelor of Computer Science</td>
+</tr>
 
-          <div class="skill-item">
-            <h3>Development Tools</h3>
-            <p>Git, GitHub, Visual Studio Code, Linux, Cisco Packet Tracer
-              and OpenClaw</p>
-          </div>
+<tr>
+<td>2022–2023</td>
+<td>DODOMA SECONDARY SCHOOL</td>
+<td>Advanced Certificate of Secondary Education Examination (ACSEE)</td>
+</tr>
 
-        </div>
-      </section>
+<tr>
+<td>2018–2021</td>
+<td>AL- QAEM SEMINARY SCONDARY SCHOOL</td>
+<td>Certificate of Secondary Education Examination (CSEE)</td>
+</tr>
 
-      <section class="section">
-        <h2 class="section-heading">Industrial <span>Experience</span></h2>
+<tr>
+<td>2010–2017</td>
+<td> DAR-UL-MUSLIMEEN PRIMARY SCHOOL</td>
+<td>Primary School Leaving Certificate</td>
+</tr>
+</tbody>
+</table>
 
-        <div class="entry">
-          <h3>Software Testing &amp; Software Analysis Trainee</h3>
-          <div class="entry-meta">NACTVET | 2026</div>
-          <ul>
-            <li>Gained practical exposure to software testing and software
-              analysis activities within an organisational environment.</li>
-            <li>Developed an understanding of reviewing software behaviour,
-              identifying issues and examining system requirements.</li>
-          </ul>
-        </div>
+<p><strong>Expected University Graduation:</strong> 2027</p>
+</section>
 
-        <div class="entry">
-          <h3>ICT Support Trainee</h3>
-          <div class="entry-meta">Geological Survey of Tanzania (GST) | 2025</div>
-          <ul>
-            <li>Gained workplace exposure to computer troubleshooting
-              and basic software support.</li>
-            <li>Participated in basic network-related support and
-              general ICT assistance activities.</li>
-          </ul>
-        </div>
-      </section>
+<!-- 5. PROFESSIONAL / INDUSTRIAL TRAINING -->
+<section>
+<h2>5. PROFESSIONAL / INDUSTRIAL TRAINING</h2>
 
-      <section class="section">
-        <h2 class="section-heading">Selected <span>Projects</span></h2>
+<p>
+My academic and professional development has provided exposure to software engineering, application development, system analysis, database technologies, machine learning and information technology. Through practical projects and continuous technical learning, I have developed an understanding of how computing principles can be applied to design, develop, evaluate and improve technology solutions.
+</p>
 
-        <div class="entry">
-          <h3>Machine Learning Weather Forecasting System</h3>
-          <div class="entry-meta">Python | Individual Academic Project</div>
-          <p>
-            Developed a machine-learning classification project for
-            predicting sunny or rainy weather conditions. Explored
-            Decision Tree, Random Forest, Logistic Regression and
-            K-Nearest Neighbours algorithms. Evaluated model performance
-            using accuracy, precision, recall, F1-score and a confusion matrix.
-          </p>
-        </div>
+<p>My professional interests and competencies include:</p>
 
-        <div class="entry">
-          <h3>Online Voting System</h3>
-          <div class="entry-meta">Core Java | Individual Academic Project</div>
-          <p>
-            Developed an electronic voting application using Java,
-            applying programming and object-oriented development concepts
-            to a digital voting use case.
-          </p>
-        </div>
+<ul>
+<li><strong>Software Development:</strong> Application development, programming, object-oriented design and implementation of software solutions using different programming languages and frameworks.</li>
 
-        <div class="entry">
-          <h3>Rural Healthcare Personnel Tracking System</h3>
-          <div class="entry-meta">PHP | Team Academic Project</div>
-          <p>
-            Participated in developing a system designed to support the
-            tracking of healthcare personnel assigned to rural hospitals,
-            including staff registration, hospital assignment,
-            attendance or service tracking and reporting.
-          </p>
-        </div>
+<li><strong>Software Analysis:</strong> Understanding system requirements, analysing software functionality, identifying system needs and evaluating possible technical solutions.</li>
 
-        <div class="entry">
-          <h3>Business Operations Management System</h3>
-          <div class="entry-meta">Python | Team Academic Project</div>
-          <p>
-            Participated in a team-based software development project
-            focused on business operations management and the application
-            of programming concepts to an organisational use case.
-          </p>
-        </div>
-      </section>
+<li><strong>Intelligent Systems:</strong> Applying machine learning concepts and classification algorithms to develop systems capable of analysing data and generating predictions.</li>
 
-      <section class="section">
-        <h2 class="section-heading">Academic <span>Background</span></h2>
+<li><strong>Database Technologies:</strong> Working with relational databases, data organisation, database design fundamentals and information management.</li>
 
-        <div class="education-card">
-          <h3>Bachelor of Computer Science</h3>
-          <p>Arusha Technical College</p>
-          <p>Expected Graduation: 2027</p>
-        </div>
-      </section>
+<li><strong>Web Technologies:</strong> Developing web-based applications using HTML, CSS, JavaScript, PHP and Laravel, with an understanding of REST API fundamentals.</li>
 
-      <section class="section">
-        <h2 class="section-heading">Professional <span>Development</span></h2>
+<li><strong>Software Quality:</strong> Understanding software testing principles, debugging, system evaluation and the importance of developing reliable applications.</li>
 
-        <div class="entry">
-          <h3>IBM Data Analytics</h3>
-          <p>Professional learning in data analytics.</p>
-        </div>
+<li><strong>Business Process Automation:</strong> Exploring automation technologies and digital workflows to improve operational efficiency and reduce repetitive manual processes.</li>
+</ul>
+</section>
 
-        <div class="entry">
-          <h3>ALX AI Essentials</h3>
-          <p>Professional learning in artificial intelligence fundamentals.</p>
-        </div>
-      </section>
+<!-- 6. WORK EXPERIENCE -->
+<section>
+<h2>6. WORK EXPERIENCE</h2>
 
-      <section class="section">
-        <h2 class="section-heading">Professional <span>Interests</span></h2>
+<h3>A. National Council for Technical and Vocational Education and Training (NACTVET)</h3>
 
-        <p class="interests">
-          Software Engineering &nbsp;•&nbsp;
-          Software Quality &amp; Analysis &nbsp;•&nbsp;
-          Intelligent Systems &nbsp;•&nbsp;
-          Applied Machine Learning &nbsp;•&nbsp;
-          Business Process Automation
-        </p>
-      </section>
+<p><strong>Position / Training Area:</strong> Software Testing and Software Analysis Trainee</p>
+<p><strong>Year:</strong> 2026</p>
+<p><strong>Duration:</strong> Approximately 2–3 months</p>
 
-    </div>
+<p><strong>Experience and Responsibilities:</strong></p>
 
-    <footer class="cv-footer">
-      <span>AMINA YAKUB MWINYIJUMA</span>
-      <span>Professional Curriculum Vitae</span>
-    </footer>
+<ul>
+<li>Gained practical exposure to software testing processes and software quality assurance practices within an organisational environment.</li>
 
-  </main>
+<li>Participated in activities involving the examination of software functionality to understand whether systems operated according to their intended requirements.</li>
 
+<li>Developed an understanding of identifying, documenting and communicating potential software defects and functional issues.</li>
+
+<li>Gained practical insight into software analysis, including understanding system requirements and evaluating application behaviour.</li>
+
+<li>Acquired knowledge of the importance of systematic testing, accurate documentation and quality considerations throughout the software development lifecycle.</li>
+
+<li>Strengthened analytical thinking and technical problem-solving skills through exposure to software-related tasks.</li>
+</ul>
+
+<h3>B. Geological Survey of Tanzania (GST)</h3>
+
+<p><strong>Position / Training Area:</strong> ICT Support Trainee</p>
+<p><strong>Year:</strong> 2025</p>
+<p><strong>Duration:</strong> Approximately 2–3 months</p>
+
+<p><strong>Experience and Responsibilities:</strong></p>
+
+<ul>
+<li>Gained practical experience in providing general information and communication technology support within an organisational working environment.</li>
+
+<li>Participated in computer troubleshooting activities involving the identification and resolution of common computer-related technical problems.</li>
+
+<li>Gained exposure to basic computer hardware and software support, including understanding common system issues and possible troubleshooting approaches.</li>
+
+<li>Assisted with general ICT support activities aimed at helping users maintain access to and use of computer systems.</li>
+
+<li>Developed familiarity with basic computer networking concepts and network-related support activities.</li>
+
+<li>Gained an understanding of the role of ICT infrastructure in supporting daily organisational operations.</li>
+
+<li>Improved technical communication, teamwork and practical problem-solving skills through exposure to workplace ICT activities.</li>
+</ul>
+</section>
+
+<!-- 7. PROJECTS AND PRACTICAL EXPERIENCE -->
+<section>
+<h2>7. PROJECTS AND PRACTICAL EXPERIENCE</h2>
+
+<h3>A. Machine Learning-Based Weather Forecasting System</h3>
+
+<p><strong>Technology:</strong> Python</p>
+<p><strong>Project Category:</strong> Individual Academic Project</p>
+
+<p>
+Developed a machine learning project focused on predicting weather conditions, specifically sunny and rainy outcomes.
+</p>
+
+<p><strong>Technical Components:</strong></p>
+
+<ul>
+<li>Applied Decision Tree, Random Forest, Logistic Regression and K-Nearest Neighbours (KNN) classification algorithms.</li>
+<li>Worked with supervised machine learning classification techniques.</li>
+<li>Evaluated model performance using accuracy, precision, recall, F1-score and confusion matrix.</li>
+<li>Compared classification approaches to understand their predictive performance.</li>
+</ul>
+
+<h3>B. Online Voting System</h3>
+
+<p><strong>Technology:</strong> Core Java</p>
+<p><strong>Project Category:</strong> Individual Academic Project</p>
+
+<p>
+Developed an academic voting application using Java to demonstrate the application of programming concepts in an electronic voting environment.
+</p>
+
+<p><strong>Technical Focus:</strong></p>
+
+<ul>
+<li>Applied object-oriented programming principles.</li>
+<li>Implemented application logic using Java.</li>
+<li>Practised software development and problem-solving through an individual project.</li>
+</ul>
+
+<h3>C. Rural Healthcare Personnel Tracking System</h3>
+
+<p><strong>Technology:</strong> PHP</p>
+<p><strong>Project Category:</strong> Team Academic Project</p>
+
+<p>
+Participated in the development of a system designed to support the tracking and management of healthcare personnel assigned from urban areas to rural hospitals.
+</p>
+
+<p><strong>System Focus:</strong></p>
+
+<ul>
+<li>Healthcare personnel registration.</li>
+<li>Hospital assignment and personnel tracking.</li>
+<li>Attendance and service monitoring.</li>
+<li>Reporting and management of personnel information.</li>
+</ul>
+
+<h3>D. Business Operations Management System</h3>
+
+<p><strong>Technology:</strong> Python</p>
+<p><strong>Project Category:</strong> Team Academic Project</p>
+
+<p>
+Participated in an academic software development project focused on applying programming and system development concepts to business operations management.
+</p>
+
+<p><strong>Technical Focus:</strong></p>
+
+<ul>
+<li>Application of Python programming.</li>
+<li>Collaborative software development.</li>
+<li>Practical application of programming and problem-solving concepts.</li>
+</ul>
+</section>
+
+<!-- 8. TECHNICAL SKILLS -->
+<section>
+<h2>8. TECHNICAL SKILLS AND COMPETENCIES</h2>
+
+<table>
+<tbody>
+<tr><th>Area</th><th>Skills / Technologies</th></tr>
+<tr><td>Programming Languages</td><td>Python, Java, PHP, C, JavaScript</td></tr>
+<tr><td>Frameworks</td><td>Laravel, Spring Boot</td></tr>
+<tr><td>Web Development</td><td>HTML, CSS, JavaScript</td></tr>
+<tr><td>Database Management</td><td>MySQL, PostgreSQL</td></tr>
+<tr><td>API Development</td><td>REST API fundamentals</td></tr>
+<tr><td>Software Development</td><td>Object-Oriented Programming, debugging, software development fundamentals</td></tr>
+<tr><td>Software Analysis and Testing</td><td>Requirements analysis, software testing fundamentals, system evaluation</td></tr>
+<tr><td>Intelligent Systems</td><td>Machine learning fundamentals, classification algorithms, model evaluation</td></tr>
+<tr><td>Development Tools</td><td>Visual Studio Code, Git, GitHub</td></tr>
+<tr><td>Operating Systems</td><td>Linux, Windows</td></tr>
+<tr><td>Networking Tools</td><td>Cisco Packet Tracer</td></tr>
+<tr><td>Automation Technologies</td><td>OpenClaw, workflow automation concepts</td></tr>
+<tr><td>Professional Competencies</td><td>Technical documentation, analytical thinking, collaborative development and problem-solving</td></tr>
+</tbody>
+</table>
+</section>
+
+<!-- 9. CERTIFICATIONS -->
+<section>
+<h2>9. PROFESSIONAL CERTIFICATIONS AND TRAINING</h2>
+
+<p>
+The following professional development areas are included based on my learning background. Their completion and credential status should be confirmed before submission.
+</p>
+
+<table>
+<tbody>
+<tr>
+<th>Programme / Training</th>
+<th>Institution / Provider</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>IBM Data Analytics</td>
+<td>IBM</td>
+<td>[Insert completion status and credential details]</td>
+</tr>
+
+<tr>
+<td>AI Essentials</td>
+<td>ALX</td>
+<td>[Insert completion status and credential details]</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>Additional Professional Development Interests:</strong></p>
+
+<ul>
+<li>Software engineering and modern application development.</li>
+<li>Data analytics and intelligent systems.</li>
+<li>Machine learning and applied artificial intelligence.</li>
+<li>Business process and workflow automation.</li>
+</ul>
+</section>
+
+<!-- 10. LANGUAGE PROFICIENCY -->
+<section>
+<h2>10. LANGUAGE PROFICIENCY</h2>
+
+<table>
+<tbody>
+<tr>
+<th>Language</th>
+<th>Speaking</th>
+<th>Reading</th>
+<th>Writing</th>
+</tr>
+
+<tr>
+<td>Kiswahili</td>
+<td>[Insert level]</td>
+<td>[Insert level]</td>
+<td>[Insert level]</td>
+</tr>
+
+<tr>
+<td>English</td>
+<td>[Insert level]</td>
+<td>[Insert level]</td>
+<td>[Insert level]</td>
+</tr>
+</tbody>
+</table>
+
+<p class="note">
+Suggested proficiency descriptions: Fluent, Good or Basic. Select only levels that accurately reflect your abilities.
+</p>
+</section>
+
+<!-- 11. PERSONAL ATTRIBUTES -->
+<section>
+<h2>11. PERSONAL ATTRIBUTES</h2>
+
+<ul>
+<li>Analytical and logical problem-solving ability.</li>
+<li>Willingness to learn and adapt to emerging technologies.</li>
+<li>Ability to work independently and collaboratively in a team.</li>
+<li>Attention to detail when approaching technical tasks.</li>
+<li>Good communication and interpersonal skills.</li>
+<li>Responsible, organised and committed to assigned responsibilities.</li>
+<li>Interest in innovation and practical technology solutions.</li>
+<li>Commitment to continuous professional development.</li>
+</ul>
+</section>
+
+<!-- 12. REFEREES -->
+<section>
+<h2>12. REFEREES</h2>
+
+<div class="referee">
+<h3>REFEREE 1</h3>
+<p><strong>Name: </strong> [Insert Full Name]</p>
+<p><strong>Position:</strong> [Insert Professional Title]</p>
+<p><strong>Organisation:</strong> [Insert Organisation]</p>
+<p><strong>Mobile Number:</strong> [Insert Phone Number]</p>
+<p><strong>Email Address:</strong> [Insert Email Address]</p>
+</div>
+
+<div class="referee">
+<h3>REFEREE 2</h3>
+<p><strong>Name:</strong> [Insert Full Name]</p>
+<p><strong>Position:</strong> [Insert Professional Title]</p>
+<p><strong>Organisation:</strong> [Insert Organisation]</p>
+<p><strong>Mobile Number:</strong> [Insert Phone Number]</p>
+<p><strong>Email Address:</strong> [Insert Email Address]</p>
+</div>
+
+<div class="referee">
+<h3>REFEREE 3</h3>
+<p><strong>Name:</strong> [Insert Full Name]</p>
+<p><strong>Position:</strong> [Insert Professional Title]</p>
+<p><strong>Organisation:</strong> [Insert Organisation]</p>
+<p><strong>Mobile Number:</strong> [Insert Phone Number]</p>
+<p><strong>Email Address:</strong> [Insert Email Address]</p>
+</div>
+</section>
+
+<!-- DECLARATION -->
+<section class="declaration">
+<h2>DECLARATION</h2>
+
+<p>
+I hereby declare that the information provided in this Curriculum Vitae is true and accurate to the best of my knowledge and belief.
+</p>
+
+<p><strong>Name:</strong> Amina Yakub Mwinyijuma</p>
+</section>
+
+</main>
 </body>
 </html>
